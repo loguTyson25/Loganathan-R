@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loganathan R</title>
+<meta name="claude:search" content="A personal portfolio site for a product lead and delivery manager, styled like a dark developer tool with code-window panels. Visitors read about a suite of ten software products, their features and status, open links to each product's demo app, key projects, career history as a git log, skills and contact details. Also called a resume site, CV page or personal landing page.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Loganathan R, Delivery Manager and Technical Project Manager, Coimbatore.">
+<meta name="description" content="Loganathan R, Product Lead, Delivery Manager and Technical Project Manager, Coimbatore.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap">
 <style>
 /* Layout: a product/devtools landing page. Dark-first IDE surfaces; sections read like a CI run: config → pipeline → deployments → git log → stack. */
@@ -119,6 +120,33 @@ section{padding-block:72px}
 .subs{display:flex;gap:6px;flex-wrap:wrap}
 .subs span{font:600 .76rem var(--mono);padding:5px 10px;color:var(--accent);border-radius:8px;border:1px solid var(--line);background:var(--bg2)}
 
+/* products */
+.ps{display:flex;height:10px;border-radius:999px;overflow:hidden;gap:2px;margin-bottom:10px}
+.ps i{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font:500 .8rem var(--mono);color:var(--muted);margin-bottom:24px}
+.legend b{color:var(--ink);font-weight:600}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--dot)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.prod{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.prod .nm{font:600 .95rem var(--mono);overflow-wrap:anywhere}
+.prod p{color:var(--muted);font-size:.9rem}
+.prod .pl{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.prod .pl span{font:500 .7rem var(--mono);padding:2px 7px;border-radius:6px;background:var(--bg2);border:1px solid var(--line)}
+.prod.road{background:transparent;border-style:dashed}
+.st-done{--c:var(--ok)}.st-dev{--c:var(--accent)}.st-qa{--c:var(--warn)}.st-road{--c:var(--muted)}
+.prod .badge{align-self:flex-start;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border-color:color-mix(in srgb,var(--c) 30%,transparent)}
+.prod .ft{margin:2px 0 0;padding-left:1.1em;color:var(--ink);font-size:.86rem}
+.prod .ft li{margin-bottom:3px}.prod .ft li::marker{color:var(--c)}
+.prod .go{display:flex;flex-direction:column;gap:1px;margin-top:6px;padding:9px 12px;border-radius:9px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 10%,transparent);min-height:44px}
+.prod .go span{font-weight:600;font-size:.9rem;color:var(--accent)}
+.prod .go small{font:500 .72rem var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.prod .go:hover{text-decoration:none;background:color-mix(in srgb,var(--accent) 18%,transparent);border-color:var(--accent)}
+@media (max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.pgrid{grid-template-columns:1fr}}
+
+.next{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;--c:var(--muted)}
+.next b{font:600 .95rem var(--mono)}.next small{color:var(--muted);font-size:.88rem}
+.next .badge{color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border-color:color-mix(in srgb,var(--c) 30%,transparent)}
 /* git log */
 .log{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:7px}
 .commit{position:relative;padding:0 0 36px 32px}
@@ -239,6 +267,7 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 <nav>
   <div class="brand"><span class="logo">LR</span>Loganathan R</div>
   <ul>
+    <li><a href="#products">Products</a></li>
     <li><a href="#pipeline">Approach</a></li>
     <li><a href="#work">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -251,10 +280,10 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 <header class="hero">
   <div class="aurora" aria-hidden="true"><i></i><i></i></div>
   <div>
-    <span class="pill"><i></i>Open to work · Delivery leadership</span>
+    <span class="pill"><i></i>Open to work · Product &amp; delivery leadership</span>
     <h1>Shipping software<br>teams <span class="grad">to production.</span></h1>
-    <p class="role">Loganathan R · Delivery Manager / Technical Project Manager</p>
-    <p class="lede"><b>10+ years in IT.</b> For the last 4, I've led end-to-end delivery for a 30+ member team at Pixous Technologies, shipping government and enterprise platforms on time and within scope. A developer background in Angular, .NET, PHP and Laravel lets me talk architecture with engineers and timelines with stakeholders.</p>
+    <p class="role">Loganathan R · Product Lead / Delivery Manager / Technical Project Manager</p>
+    <p class="lede"><b>10+ years in IT.</b> At Pixous Technologies I own a <b>product suite</b>, 10 web, mobile and TV products, and lead delivery for a 30+ member team shipping government and enterprise platforms. A developer background in Angular, .NET, PHP and Laravel lets me talk architecture with engineers and timelines with stakeholders.</p>
     <div class="actions">
       <a class="btn primary" href="#contact">Get in touch</a>
       <a class="btn" href="https://www.linkedin.com/in/loganathan-r-b9b5b8214/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -268,9 +297,9 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
       <div><b>Loganathan R</b><small>Coimbatore, Tamil Nadu, India</small></div>
     </div>
 <pre class="code"><span class="ln">1</span><span class="k">export const</span> loganathan = {
-<span class="ln">2</span>  role: <span class="s">"Delivery Manager"</span>,
+<span class="ln">2</span>  role: [<span class="s">"Product Lead"</span>, <span class="s">"Delivery Manager"</span>],
 <span class="ln">3</span>  experience: <span class="n">10</span>, <span class="c">// years</span>
-<span class="ln">4</span>  team: <span class="n">30</span>, projects: <span class="n">13</span>, clients: <span class="n">4</span>,
+<span class="ln">4</span>  products: <span class="n">10</span>, projects: <span class="n">13</span>, team: <span class="n">30</span>,
 <span class="ln">5</span>  method: [<span class="s">"Agile"</span>, <span class="s">"Scrum"</span>],
 <span class="ln">6</span>  ships: <span class="s">"DEV → QA → TEST → PROD"</span>,
 <span class="ln">7</span>  openToWork: <span class="k">true</span>,
@@ -281,11 +310,28 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 <div class="stats">
   <div class="stat"><strong>10+</strong><span>years in IT</span></div>
   <div class="stat"><strong>13</strong><span>concurrent projects</span></div>
-  <div class="stat"><strong>4</strong><span>client accounts</span></div>
+  <div class="stat"><strong>10</strong><span>products in the suite</span></div>
   <div class="stat"><strong>30+</strong><span>team members led</span></div>
 </div>
 
 <div class="marquee" aria-label="Tech stack"><div class="track"><span>Angular</span><span>.NET</span><span>Laravel</span><span>PHP</span><span>REST APIs</span><span>GitHub Actions</span><span>CI/CD</span><span>Jira</span><span>Confluence</span><span>Power BI</span><span>Scrum</span><span>Windows Server</span><span>MySQL</span><span>Agile</span><span>Angular</span><span>.NET</span><span>Laravel</span><span>PHP</span><span>REST APIs</span><span>GitHub Actions</span><span>CI/CD</span><span>Jira</span><span>Confluence</span><span>Power BI</span><span>Scrum</span><span>Windows Server</span><span>MySQL</span><span>Agile</span></div></div>
+
+<section id="products">
+  <div class="sh"><div><div class="eyebrow">// product suite</div><h2>The product suite</h2></div><p>Ten reusable products built from government engagements, each with its own repository, dev environment and documentation, ready to configure for new clients. Each card links to the product's demo environment.</p></div>
+  <div class="ps" aria-hidden="true"><i style="flex:2;background:var(--ok)"></i><i style="flex:4;background:var(--accent)"></i><i style="flex:2;background:var(--warn)"></i><i style="flex:2;background:var(--line)"></i></div>
+  <div class="legend"><span style="--dot:var(--ok)"><b>2</b> completed</span><span style="--dot:var(--accent)"><b>4</b> development complete</span><span style="--dot:var(--warn)"><b>2</b> in testing</span><span style="--dot:var(--muted)"><b>2</b> on the roadmap</span></div>
+  <div class="pgrid">
+      <article class="prod st-done"><span class="badge">● Completed</span><div class="nm">WellScheme</div><p>Citizens apply for government welfare schemes online, and officials review and approve them in one workflow.</p><ul class="ft"><li>Online scheme applications</li><li>Multi-level review and approval</li><li>Application status tracking</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://pix-wellscheme-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>pix-wellscheme-dev.pixoustech.app</small></a></article>
+      <article class="prod st-done"><span class="badge">● Completed</span><div class="nm">MemScheme</div><p>A welfare board's member registry: members sign up, get an ID card and access the board's schemes.</p><ul class="ft"><li>Member registration</li><li>Automatic ID card generation</li><li>Welfare scheme management</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://welfareregistry-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>welfareregistry-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">LoanScheme</div><p>Education loans for beneficiaries, from disbursement through repayment.</p><ul class="ft"><li>Loan disbursement</li><li>Repayment schedules</li><li>Outstanding balance tracking</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://educationloan-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>educationloan-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">TenderBid</div><p>Runs tenders from publication to award, giving officials one view of every bid.</p><ul class="ft"><li>Tender creation and publishing</li><li>Bid management</li><li>Tender status reporting</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://tendermanager-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>tendermanager-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">WorkProgress</div><p>Monitors and evaluates project work, with progress updates sent in from the field.</p><ul class="ft"><li>Project progress tracking</li><li>Field updates from mobile</li><li>Monitoring and evaluation reports</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://progresstracker-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>progresstracker-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">SiteView</div><p>Site patrol monitoring on web and mobile, plus a TV view for control rooms.</p><ul class="ft"><li>Patrol monitoring</li><li>Mobile app for patrol staff</li><li>TV display for live status</li></ul><div class="pl"><span>Web</span><span>Mobile</span><span>TV</span></div><a class="go" href="http://patrolmonitor-dev.pixous.info" target="_blank" rel="noopener"><span>Open app ↗</span><small>patrolmonitor-dev.pixous.info</small></a></article>
+      <article class="prod st-qa"><span class="badge">● In QA</span><div class="nm">CourseAttendance</div><p>Schedules courses, records attendance and reports on participation.</p><ul class="ft"><li>Course scheduling</li><li>Attendance capture on mobile</li><li>Participation reports</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://attendancelog-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>attendancelog-dev.pixoustech.app</small></a></article>
+      <article class="prod st-qa"><span class="badge">● Unit testing</span><div class="nm">ShopCart</div><p>An e-commerce product: a storefront with cart and order handling.</p><ul class="ft"><li>Product catalogue</li><li>Cart and checkout</li><li>Order management</li></ul><div class="pl"><span>Web</span></div><a class="go" href="http://pixshopcart-dev.pixous.info" target="_blank" rel="noopener"><span>Open app ↗</span><small>pixshopcart-dev.pixous.info</small></a></article>
+  </div>
+  <div class="next"><span class="badge">● Roadmap</span><b>Progress 360</b><b>Facilio</b><small>Planned for the next product cycle.</small></div>
+</section>
 
 <section id="pipeline">
   <div class="sh"><div><div class="eyebrow">// how I ship</div><h2>Requirement to production, governed.</h2></div><p>Every project runs through the same release pipeline I built on GitHub Actions.</p></div>
@@ -350,10 +396,20 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 </section>
 
 <section id="experience">
-  <div class="sh"><div><div class="eyebrow">// git log --career</div><h2>Experience</h2></div><p>From PHP developer to leading delivery across four client accounts.</p></div>
+  <div class="sh"><div><div class="eyebrow">// git log --career</div><h2>Experience</h2></div><p>From PHP developer to leading a product suite and delivery across four client accounts.</p></div>
   <ol class="log"><span class="fill" aria-hidden="true"></span>
     <li class="commit head">
-      <div class="ref"><span class="br">HEAD → current</span><span>4 years · present</span></div>
+      <div class="ref"><span class="br">HEAD → current</span><span>present</span></div>
+      <h3>Product Lead <span class="co">@ Pixous Technologies</span></h3>
+      <ul>
+        <li>Lead a product suite of 10 reusable products (8 in build, 2 on the roadmap) for welfare schemes, member registries, education loans, attendance, tenders, work progress, site patrol and e-commerce.</li>
+        <li>Own each product's vision, roadmap and backlog, turning insight from government engagements into configurable products for new clients.</li>
+        <li>Set a standard product framework: a GitHub repository, dev environment and shared documentation for every product.</li>
+        <li>Coordinate development, QA and DevOps through to release across web, mobile and TV.</li>
+      </ul>
+    </li>
+    <li class="commit">
+      <div class="ref"><span>4 years · present</span></div>
       <h3>Technical Lead / Delivery Manager <span class="co">@ Pixous Technologies</span></h3>
       <ul>
         <li>Lead delivery of 13 concurrent projects across 4 client accounts with a 30+ member cross-functional team.</li>
@@ -383,12 +439,12 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 <section id="stack">
   <div class="sh"><div><div class="eyebrow">// stack</div><h2>Core skills</h2></div></div>
   <div class="stack">
+    <div class="mod"><h3>product.management</h3><ul><li>Product ownership</li><li>Roadmapping</li><li>Backlog prioritization</li><li>Product lifecycle</li><li>Web, mobile &amp; TV</li></ul></div>
     <div class="mod"><h3>project.management</h3><ul><li>Delivery management</li><li>Project governance</li><li>Risk &amp; dependency</li><li>Change management</li><li>Release management</li><li>Program coordination</li></ul></div>
     <div class="mod"><h3>agile.scrum</h3><ul><li>Scrum Master</li><li>Sprint planning</li><li>Backlog grooming</li><li>Retrospectives</li><li>Release planning</li><li>Jira &amp; Confluence</li></ul></div>
     <div class="mod"><h3>business.analysis</h3><ul><li>BRD / FRD</li><li>Gap analysis</li><li>Process mapping</li><li>User stories</li><li>Acceptance criteria</li><li>Functional specs</li></ul></div>
     <div class="mod"><h3>people.stakeholders</h3><ul><li>Team leadership</li><li>Resource management</li><li>Performance management</li><li>Stakeholder management</li><li>Vendor coordination</li></ul></div>
-    <div class="mod"><h3>release.devops</h3><ul><li>DEV/QA/TEST/PROD</li><li>GitHub Actions</li><li>CI/CD governance</li><li>Windows Server</li><li>cPanel</li></ul></div>
-    <div class="mod"><h3>reporting.tech</h3><ul><li>Power BI</li><li>KPI dashboards</li><li>Executive reporting</li><li>Angular + .NET</li><li>PHP / Laravel</li><li>REST APIs</li></ul></div>
+    <div class="mod"><h3>release.tech</h3><ul><li>DEV/QA/TEST/PROD</li><li>GitHub Actions</li><li>CI/CD governance</li><li>Windows Server</li><li>Power BI</li><li>Angular + .NET</li><li>PHP / Laravel</li><li>REST APIs</li></ul></div>
   </div>
 </section>
 
@@ -408,9 +464,10 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
       <div>
         <div class="eyebrow">// let's talk</div>
         <h2 style="margin-top:8px">Need someone to get your project to production?</h2>
-        <p>I'm open to Delivery Manager and Technical Project Manager roles. Reach out by phone or LinkedIn.</p>
+        <p>I'm open to Product Lead, Delivery Manager and Technical Project Manager roles. Reach out by email, phone or LinkedIn.</p>
       </div>
       <div class="rows">
+        <div class="row"><div><div class="lbl">email</div><div class="val">rlogu804@gmail.com</div></div><button type="button" id="copy-email" data-copy="rlogu804@gmail.com">Copy</button></div>
         <div class="row"><div><div class="lbl">phone</div><div class="val">+91 77084 76566</div></div><button type="button" id="copy-phone" data-copy="+917708476566">Copy</button></div>
         <div class="row"><div><div class="lbl">linkedin</div><div class="val"><a href="https://www.linkedin.com/in/loganathan-r-b9b5b8214/" target="_blank" rel="noopener">in/loganathan-r-b9b5b8214 ↗</a></div></div></div>
         <div class="row"><div><div class="lbl">location</div><div class="val">Coimbatore, Tamil Nadu, India</div></div></div>
@@ -453,7 +510,7 @@ document.querySelectorAll('.card').forEach(function(c){c.addEventListener('point
 document.querySelectorAll('.jobc').forEach(function(j,i){j.style.setProperty('--i',i)});
 if(reduce||!('IntersectionObserver' in window))return;
 // reveal: only elements below the fold start hidden; safety timer shows all
-var targets=document.querySelectorAll('.sh, .card, .commit, .mod, .term, .stat, .run');
+var targets=document.querySelectorAll('.sh, .card, .prod, .commit, .mod, .term, .stat, .run');
 targets.forEach(function(el){
   el.classList.add('reveal');
   var sib=el.parentElement?Array.prototype.indexOf.call(el.parentElement.children,el):0;
