@@ -147,6 +147,13 @@ section{padding-block:72px}
 .next{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;--c:var(--muted)}
 .next b{font:600 .95rem var(--mono)}.next small{color:var(--muted);font-size:.88rem}
 .next .badge{color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border-color:color-mix(in srgb,var(--c) 30%,transparent)}
+.role-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 16px;scroll-margin-top:90px}
+.grid + .role-h{margin-top:40px}
+.role-h h3{font-size:1.25rem;font-weight:650}
+.role-h span{font:500 .82rem var(--mono);color:var(--muted)}
+.commit .pj{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.commit .pj a{font:500 .76rem var(--mono);padding:4px 10px;border-radius:6px;background:var(--bg2);border:1px solid var(--line);color:var(--ink)}
+.commit .pj a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 /* git log */
 .log{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:7px}
 .commit{position:relative;padding:0 0 36px 32px}
@@ -283,7 +290,7 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
     <span class="pill"><i></i>Open to work · Product &amp; delivery leadership</span>
     <h1>Shipping software<br>teams <span class="grad">to production.</span></h1>
     <p class="role">Loganathan R · Product Lead / Delivery Manager / Technical Project Manager</p>
-    <p class="lede"><b>10+ years in IT.</b> At Pixous Technologies I own a <b>product suite</b>, 10 web, mobile and TV products, and lead delivery for a 30+ member team shipping government and enterprise platforms. A developer background in Angular, .NET, PHP and Laravel lets me talk architecture with engineers and timelines with stakeholders.</p>
+    <p class="lede"><b>9+ years in IT.</b> At Pixous Technologies I grew from Software Developer to Delivery Manager to Product Lead in under three years. I now own a <b>suite of 10 web, mobile and TV products</b>, after leading a 30+ member team shipping government platforms. A developer background in Angular, .NET, PHP and Laravel lets me talk architecture with engineers and timelines with stakeholders.</p>
     <div class="actions">
       <a class="btn primary" href="#contact">Get in touch</a>
       <a class="btn" href="https://www.linkedin.com/in/loganathan-r-b9b5b8214/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -298,7 +305,7 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
     </div>
 <pre class="code"><span class="ln">1</span><span class="k">export const</span> loganathan = {
 <span class="ln">2</span>  role: [<span class="s">"Product Lead"</span>, <span class="s">"Delivery Manager"</span>],
-<span class="ln">3</span>  experience: <span class="n">10</span>, <span class="c">// years</span>
+<span class="ln">3</span>  experience: <span class="n">9</span>, <span class="c">// years</span>
 <span class="ln">4</span>  products: <span class="n">10</span>, projects: <span class="n">13</span>, team: <span class="n">30</span>,
 <span class="ln">5</span>  method: [<span class="s">"Agile"</span>, <span class="s">"Scrum"</span>],
 <span class="ln">6</span>  ships: <span class="s">"DEV → QA → TEST → PROD"</span>,
@@ -308,8 +315,8 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 </header>
 
 <div class="stats">
-  <div class="stat"><strong>10+</strong><span>years in IT</span></div>
-  <div class="stat"><strong>13</strong><span>concurrent projects</span></div>
+  <div class="stat"><strong>9+</strong><span>years in IT</span></div>
+  <div class="stat"><strong>13</strong><span>concurrent projects led</span></div>
   <div class="stat"><strong>10</strong><span>products in the suite</span></div>
   <div class="stat"><strong>30+</strong><span>team members led</span></div>
 </div>
@@ -317,20 +324,20 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 <div class="marquee" aria-label="Tech stack"><div class="track"><span>Angular</span><span>.NET</span><span>Laravel</span><span>PHP</span><span>REST APIs</span><span>GitHub Actions</span><span>CI/CD</span><span>Jira</span><span>Confluence</span><span>Power BI</span><span>Scrum</span><span>Windows Server</span><span>MySQL</span><span>Agile</span><span>Angular</span><span>.NET</span><span>Laravel</span><span>PHP</span><span>REST APIs</span><span>GitHub Actions</span><span>CI/CD</span><span>Jira</span><span>Confluence</span><span>Power BI</span><span>Scrum</span><span>Windows Server</span><span>MySQL</span><span>Agile</span></div></div>
 
 <section id="products">
-  <div class="sh"><div><div class="eyebrow">// product suite</div><h2>The product suite</h2></div><p>Ten reusable products built from government engagements, each with its own repository, dev environment and documentation, ready to configure for new clients. Each card links to the product's demo environment.</p></div>
+  <div class="sh"><div><div class="eyebrow">// product lead · apr 2026 – present</div><h2>The product suite</h2></div><p>Ten reusable products built from government engagements, each with its own repository, dev environment and documentation, ready to configure for new clients. Each card links to the product's demo.</p></div>
   <div class="ps" aria-hidden="true"><i style="flex:2;background:var(--ok)"></i><i style="flex:4;background:var(--accent)"></i><i style="flex:2;background:var(--warn)"></i><i style="flex:2;background:var(--line)"></i></div>
   <div class="legend"><span style="--dot:var(--ok)"><b>2</b> completed</span><span style="--dot:var(--accent)"><b>4</b> development complete</span><span style="--dot:var(--warn)"><b>2</b> in testing</span><span style="--dot:var(--muted)"><b>2</b> on the roadmap</span></div>
   <div class="pgrid">
-      <article class="prod st-done"><span class="badge">● Completed</span><div class="nm">WellScheme</div><p>Citizens apply for government welfare schemes online, and officials review and approve them in one workflow.</p><ul class="ft"><li>Online scheme applications</li><li>Multi-level review and approval</li><li>Application status tracking</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://pix-wellscheme-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>pix-wellscheme-dev.pixoustech.app</small></a></article>
-      <article class="prod st-done"><span class="badge">● Completed</span><div class="nm">MemScheme</div><p>A welfare board's member registry: members sign up, get an ID card and access the board's schemes.</p><ul class="ft"><li>Member registration</li><li>Automatic ID card generation</li><li>Welfare scheme management</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://welfareregistry-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>welfareregistry-dev.pixoustech.app</small></a></article>
-      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">LoanScheme</div><p>Education loans for beneficiaries, from disbursement through repayment.</p><ul class="ft"><li>Loan disbursement</li><li>Repayment schedules</li><li>Outstanding balance tracking</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://educationloan-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>educationloan-dev.pixoustech.app</small></a></article>
-      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">TenderBid</div><p>Runs tenders from publication to award, giving officials one view of every bid.</p><ul class="ft"><li>Tender creation and publishing</li><li>Bid management</li><li>Tender status reporting</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://tendermanager-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>tendermanager-dev.pixoustech.app</small></a></article>
-      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">WorkProgress</div><p>Monitors and evaluates project work, with progress updates sent in from the field.</p><ul class="ft"><li>Project progress tracking</li><li>Field updates from mobile</li><li>Monitoring and evaluation reports</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://progresstracker-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>progresstracker-dev.pixoustech.app</small></a></article>
-      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">SiteView</div><p>Site patrol monitoring on web and mobile, plus a TV view for control rooms.</p><ul class="ft"><li>Patrol monitoring</li><li>Mobile app for patrol staff</li><li>TV display for live status</li></ul><div class="pl"><span>Web</span><span>Mobile</span><span>TV</span></div><a class="go" href="http://patrolmonitor-dev.pixous.info" target="_blank" rel="noopener"><span>Open app ↗</span><small>patrolmonitor-dev.pixous.info</small></a></article>
-      <article class="prod st-qa"><span class="badge">● In QA</span><div class="nm">CourseAttendance</div><p>Schedules courses, records attendance and reports on participation.</p><ul class="ft"><li>Course scheduling</li><li>Attendance capture on mobile</li><li>Participation reports</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://attendancelog-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open app ↗</span><small>attendancelog-dev.pixoustech.app</small></a></article>
-      <article class="prod st-qa"><span class="badge">● Unit testing</span><div class="nm">ShopCart</div><p>An e-commerce product: a storefront with cart and order handling.</p><ul class="ft"><li>Product catalogue</li><li>Cart and checkout</li><li>Order management</li></ul><div class="pl"><span>Web</span></div><a class="go" href="http://pixshopcart-dev.pixous.info" target="_blank" rel="noopener"><span>Open app ↗</span><small>pixshopcart-dev.pixous.info</small></a></article>
+      <article class="prod st-done"><span class="badge">● Completed</span><div class="nm">WellScheme</div><p>Citizens apply for welfare schemes online, and officers approve in stages.</p><ul class="ft"><li>Online scheme applications</li><li>Multi-level review and approval</li><li>Application status tracking</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://pix-wellscheme-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open demo ↗</span><small>pix-wellscheme-dev.pixoustech.app</small></a></article>
+      <article class="prod st-done"><span class="badge">● Completed</span><div class="nm">MemScheme</div><p>A welfare board registry that generates member ID cards.</p><ul class="ft"><li>Member registration</li><li>Automatic ID card generation</li><li>Welfare scheme management</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://welfareregistry-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open demo ↗</span><small>welfareregistry-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">LoanScheme</div><p>Handles education loans, repayment schedules and balances.</p><ul class="ft"><li>Loan disbursement</li><li>Repayment schedules</li><li>Outstanding balance tracking</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://educationloan-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open demo ↗</span><small>educationloan-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">TenderBid</div><p>Covers the tender cycle, including bids and awards.</p><ul class="ft"><li>Tender creation and publishing</li><li>Bid management</li><li>Tender status reporting</li></ul><div class="pl"><span>Web</span></div><a class="go" href="https://tendermanager-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open demo ↗</span><small>tendermanager-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">WorkProgress</div><p>Field teams post updates that feed monitoring reports.</p><ul class="ft"><li>Project progress tracking</li><li>Field updates from mobile</li><li>Monitoring and evaluation reports</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://progresstracker-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open demo ↗</span><small>progresstracker-dev.pixoustech.app</small></a></article>
+      <article class="prod st-dev"><span class="badge">● Dev complete</span><div class="nm">SiteView</div><p>Tracks site patrols and shows them on a control-room TV.</p><ul class="ft"><li>Patrol monitoring</li><li>Mobile app for patrol staff</li><li>TV display for live status</li></ul><div class="pl"><span>Web</span><span>Mobile</span><span>TV</span></div><a class="go" href="http://patrolmonitor-dev.pixous.info" target="_blank" rel="noopener"><span>Open demo ↗</span><small>patrolmonitor-dev.pixous.info</small></a></article>
+      <article class="prod st-qa"><span class="badge">● In QA</span><div class="nm">CourseAttendance</div><p>Schedules courses and records attendance by mobile.</p><ul class="ft"><li>Course scheduling</li><li>Attendance capture on mobile</li><li>Participation reports</li></ul><div class="pl"><span>Web</span><span>Mobile</span></div><a class="go" href="https://attendancelog-dev.pixoustech.app" target="_blank" rel="noopener"><span>Open demo ↗</span><small>attendancelog-dev.pixoustech.app</small></a></article>
+      <article class="prod st-qa"><span class="badge">● Unit testing</span><div class="nm">ShopCart</div><p>Online store with cart, checkout and order handling.</p><ul class="ft"><li>Product catalogue</li><li>Cart and checkout</li><li>Order management</li></ul><div class="pl"><span>Web</span></div><a class="go" href="http://pixshopcart-dev.pixous.info" target="_blank" rel="noopener"><span>Open demo ↗</span><small>pixshopcart-dev.pixous.info</small></a></article>
   </div>
-  <div class="next"><span class="badge">● Roadmap</span><b>Progress 360</b><b>Facilio</b><small>Planned for the next product cycle.</small></div>
+  <div class="next"><span class="badge">● Roadmap</span><b>Progress 360</b><b>Facilio</b><small>On the roadmap for the next cycle.</small></div>
 </section>
 
 <section id="pipeline">
@@ -348,49 +355,53 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 </section>
 
 <section id="work">
-  <div class="sh"><div><div class="eyebrow">// deployments</div><h2>Key projects</h2></div><p>Government and enterprise platforms delivered from requirements through production.</p></div>
+  <div class="sh"><div><div class="eyebrow">// deployments</div><h2>Key projects</h2></div><p>Government platforms I built and delivered at Pixous Technologies, grouped by the role I held.</p></div>
+  <div class="role-h" id="work-delivery"><h3>Technical Lead / Delivery Manager</h3><span>Sep 2024 – Mar 2026</span></div>
   <div class="grid">
-    <article class="card">
-      <div class="top"><span>01 · Tenders, Monitoring &amp; Evaluation</span><span class="badge">● live</span></div>
+    <article class="card wide">
+      <div class="top"><span>Tenders &amp; monitoring</span><span class="badge">● live</span></div>
       <h3>TIPS &amp; TIME</h3>
-      <p>Platforms to manage tenders end to end and to monitor and evaluate project progress, giving officials one view from tender to completion.</p>
+      <p>Platforms to manage tenders and monitor projects.</p>
       <div class="subs"><span>TIPS</span><span>TIME</span></div>
       <div class="tags"><span>Angular</span><span>.NET</span><span>CI/CD</span></div>
     </article>
-    <article class="card">
-      <div class="top"><span>02 · Advanced Tender Monitoring</span><span class="badge">● live</span></div>
+    <article class="card wide">
+      <div class="top"><span>Tender status</span><span class="badge">● live</span></div>
       <h3>Patrol 360</h3>
-      <p>Advanced tender monitoring with a 360° view of every tender's status, progress and follow-up actions.</p>
-      <div class="subs"><span>Patrol 360</span></div>
+      <p>Gives a 360° status view of tenders.</p>
+      <div class="subs"><span>Status</span><span>Progress</span><span>Follow-up</span></div>
       <div class="tags"><span>Monitoring</span><span>Reporting</span></div>
     </article>
-    <article class="card">
-      <div class="top"><span>03 · Schemes</span><span class="badge">● live</span></div>
-      <h3>Scheme Application</h3>
-      <p>Online application portal where citizens apply for government schemes and officials process them through review and approval.</p>
-      <div class="subs"><span>Scheme Application</span></div>
-      <div class="tags"><span>Angular</span><span>.NET</span><span>UAT</span></div>
-    </article>
-    <article class="card">
-      <div class="top"><span>04 · Attendance &amp; Courses</span><span class="badge">● live</span></div>
-      <h3>TAMS</h3>
-      <p>Attendance tracking and course management: schedule courses, record attendance and report on participation.</p>
-      <div class="subs"><span>Attendance Tracking</span><span>Course Management</span></div>
-      <div class="tags"><span>Angular</span><span>.NET</span></div>
-    </article>
-    <article class="card">
-      <div class="top"><span>05 · Welfare Board</span><span class="badge">● live</span></div>
+    <article class="card wide">
+      <div class="top"><span>Welfare board</span><span class="badge">● live</span></div>
       <h3>One Portal</h3>
-      <p>Single portal for members: registration, automatic ID card generation and management of welfare schemes, built with development, mobile, data, QA and UI/UX teams.</p>
+      <p>Welfare board members register, get ID cards and access schemes.</p>
       <div class="subs"><span>Member Registration</span><span>ID Card Generation</span><span>Scheme Management</span></div>
       <div class="tags"><span>Angular</span><span>.NET</span><span>Scrum</span><span>Jira</span></div>
     </article>
-    <article class="card">
-      <div class="top"><span>06 · Loan &amp; Repayment</span><span class="badge">● live</span></div>
+    <article class="card wide">
+      <div class="top"><span>Loans</span><span class="badge">● live</span></div>
       <h3>TELP</h3>
-      <p>Loan and repayment management: track loan disbursement, repayment schedules and outstanding balances for beneficiaries.</p>
+      <p>Manages loans and their repayment.</p>
       <div class="subs"><span>Loan Management</span><span>Repayment Tracking</span></div>
       <div class="tags"><span>Delivery ownership</span><span>Release governance</span></div>
+    </article>
+  </div>
+  <div class="role-h" id="work-developer"><h3>Software Developer</h3><span>Jul 2023 – Aug 2024</span></div>
+  <div class="grid">
+    <article class="card wide">
+      <div class="top"><span>Schemes</span><span class="badge">● live</span></div>
+      <h3>Scheme Application</h3>
+      <p>Citizens apply for government schemes, followed by official review.</p>
+      <div class="subs"><span>Online applications</span><span>Official review</span></div>
+      <div class="tags"><span>Angular</span><span>.NET</span><span>UAT</span></div>
+    </article>
+    <article class="card wide">
+      <div class="top"><span>Attendance &amp; courses</span><span class="badge">● live</span></div>
+      <h3>TAMS</h3>
+      <p>Manages courses and tracks attendance.</p>
+      <div class="subs"><span>Course Management</span><span>Attendance Tracking</span></div>
+      <div class="tags"><span>Angular</span><span>.NET</span></div>
     </article>
   </div>
 </section>
@@ -399,40 +410,65 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
   <div class="sh"><div><div class="eyebrow">// git log --career</div><h2>Experience</h2></div><p>From PHP developer to leading a product suite and delivery across four client accounts.</p></div>
   <ol class="log"><span class="fill" aria-hidden="true"></span>
     <li class="commit head">
-      <div class="ref"><span class="br">HEAD → current</span><span>present</span></div>
+      <div class="ref"><span class="br">HEAD → current</span><span>Apr 2026 – Present</span></div>
       <h3>Product Lead <span class="co">@ Pixous Technologies</span></h3>
       <ul>
-        <li>Lead a product suite of 10 reusable products (8 in build, 2 on the roadmap) for welfare schemes, member registries, education loans, attendance, tenders, work progress, site patrol and e-commerce.</li>
-        <li>Own each product's vision, roadmap and backlog, turning insight from government engagements into configurable products for new clients.</li>
+        <li>Own a suite of 10 reusable products: 8 built or in build, 2 on the roadmap.</li>
+        <li>Set each product's vision, roadmap and backlog, turning insight from government engagements into configurable products for new clients.</li>
+        <li>Delivered AI document validation and an AI message drafter for officers on a government welfare-scheme platform.</li>
+        <li>Delivered a configurable approval workflow, where stages are set as mandatory or skippable without code changes.</li>
         <li>Set a standard product framework: a GitHub repository, dev environment and shared documentation for every product.</li>
         <li>Coordinate development, QA and DevOps through to release across web, mobile and TV.</li>
       </ul>
+      <div class="pj"><a href="https://pix-wellscheme-dev.pixoustech.app" target="_blank" rel="noopener">WellScheme ↗</a><a href="https://welfareregistry-dev.pixoustech.app" target="_blank" rel="noopener">MemScheme ↗</a><a href="https://educationloan-dev.pixoustech.app" target="_blank" rel="noopener">LoanScheme ↗</a><a href="https://tendermanager-dev.pixoustech.app" target="_blank" rel="noopener">TenderBid ↗</a><a href="https://progresstracker-dev.pixoustech.app" target="_blank" rel="noopener">WorkProgress ↗</a><a href="http://patrolmonitor-dev.pixous.info" target="_blank" rel="noopener">SiteView ↗</a><a href="https://attendancelog-dev.pixoustech.app" target="_blank" rel="noopener">CourseAttendance ↗</a><a href="http://pixshopcart-dev.pixous.info" target="_blank" rel="noopener">ShopCart ↗</a></div>
     </li>
     <li class="commit">
-      <div class="ref"><span>4 years · present</span></div>
+      <div class="ref"><span>Sep 2024 – Mar 2026</span></div>
       <h3>Technical Lead / Delivery Manager <span class="co">@ Pixous Technologies</span></h3>
       <ul>
-        <li>Lead delivery of 13 concurrent projects across 4 client accounts with a 30+ member cross-functional team.</li>
-        <li>Own government platforms (TIPS, TIME, Patrol 360, TAMS, One Portal, TELP and scheme applications) from requirements to production.</li>
-        <li>Run Agile ceremonies and turn stakeholder needs into user stories and sprint plans.</li>
-        <li>Lead client engagement: requirement gathering, gap analysis, specs, demos and weekly status calls.</li>
-        <li>Built DEV → QA → TEST → PROD release pipelines on GitHub Actions.</li>
+        <li>Led delivery of 13 concurrent projects across 4 client accounts with a 30+ member cross-functional team.</li>
+        <li>Owned government platforms from requirement gathering to production release.</li>
+        <li>Ran Agile ceremonies and turned stakeholder needs into user stories and sprint plans.</li>
+        <li>Led client engagement: requirement workshops, gap analysis, specs, demos, UAT and weekly status calls.</li>
+        <li>Built DEV → QA → TEST → PROD release pipelines on GitHub Actions, replacing manual deployments.</li>
         <li>Introduced deployment checklists and review processes adopted by every project team.</li>
-        <li>Mentor developers, manage performance and resolve inter-team conflicts.</li>
+        <li>Mentored developers, managed performance and resolved inter-team conflicts.</li>
+      </ul>
+      <div class="pj"><a href="#work-delivery">TIPS &amp; TIME</a><a href="#work-delivery">Patrol 360</a><a href="#work-delivery">One Portal</a><a href="#work-delivery">TELP</a></div>
+    </li>
+    <li class="commit">
+      <div class="ref"><span>Jul 2023 – Aug 2024</span></div>
+      <h3>Software Developer <span class="co">@ Pixous Technologies</span></h3>
+      <ul>
+        <li>Built and maintained Angular and .NET modules for government platforms: features, APIs and defect fixes through to release.</li>
+        <li>Promoted to Technical Lead / Delivery Manager in September 2024.</li>
+      </ul>
+      <div class="pj"><a href="#work-developer">Scheme Application</a><a href="#work-developer">TAMS</a></div>
+    </li>
+    <li class="commit">
+      <div class="ref"><span>2022 – Jun 2023</span></div>
+      <h3>Founder / Owner <span class="co">@ Grocery business (self-employed)</span></h3>
+      <ul>
+        <li>Started and ran the business: suppliers, stock planning, pricing, customer service and finances.</li>
       </ul>
     </li>
     <li class="commit">
-      <div class="ref"><span>3 years</span></div>
+      <div class="ref"><span>2021 – 2022</span></div>
       <h3>Laravel Developer <span class="co">@ Proplus Logics</span></h3>
       <ul>
-        <li>Built Laravel web apps and admin panels from analysed business requirements.</li>
-        <li>Architected REST APIs for the Juvee three-role delivery platform with Paytm, SMS and FCM.</li>
+        <li>Architected REST APIs and the admin panel for Juvee, a three-role delivery platform with Paytm, SMS and FCM.</li>
         <li>Delivered ERP modules (UrbanKalika, SS Associates) and a DOCX-to-XML conversion utility.</li>
       </ul>
     </li>
-    <li class="commit"><div class="ref"><span>1 year</span></div><h3>Yii Developer <span class="co">@ Tecnodue Technology</span></h3><ul><li>Yii MVC applications, database design, features and bug fixes.</li></ul></li>
-    <li class="commit"><div class="ref"><span>1 year</span></div><h3>CodeIgniter Developer <span class="co">@ Ganaguru Technology</span></h3><ul><li>Built and enhanced CodeIgniter applications and database operations.</li></ul></li>
-    <li class="commit"><div class="ref"><span>1 year · initial commit</span></div><h3>PHP Developer <span class="co">@ Vaiha Technology &amp; INFO Adventures</span></h3><ul><li>Database-driven web applications in core PHP and MySQL.</li></ul></li>
+    <li class="commit">
+      <div class="ref"><span>2017 – 2021 · initial commit</span></div>
+      <h3>PHP Developer <span class="co">@ Tecnodue, Ganaguru and Vaiha Technology</span></h3>
+      <ul>
+        <li>Tecnodue Technology: Yii Developer, 1 year.</li>
+        <li>Ganaguru Technology: CodeIgniter Developer, 1 year.</li>
+        <li>Vaiha Technology &amp; INFO Adventures: PHP Developer, 1 year.</li>
+      </ul>
+    </li>
   </ol>
 </section>
 
@@ -451,8 +487,8 @@ nav ul a.active{color:var(--ink);background:var(--panel)}
 <section id="education" style="padding-top:0">
   <div class="sh"><div><div class="eyebrow">// credentials</div><h2>Education &amp; certification</h2></div></div>
   <div class="edu">
-    <div class="mod"><h3>degree.pg</h3><b>MCA</b><p>INFO Institute of Engineering, Coimbatore</p></div>
-    <div class="mod"><h3>degree.ug</h3><b>B.Sc. Computer Science</b><p>Sri Ramakrishna Mission Vidyalaya CAS, Coimbatore</p></div>
+    <div class="mod"><h3>degree.pg</h3><b>MCA</b><p>INFO Institute of Engineering, Coimbatore · 2016</p></div>
+    <div class="mod"><h3>degree.ug</h3><b>B.Sc. Computer Science</b><p>Sri Ramakrishna Mission Vidyalaya CAS, Coimbatore · 2014</p></div>
     <div class="mod"><h3>certification</h3><b>TestDome Certified</b><p>Web Development, PHP, Laravel, SQL</p></div>
   </div>
 </section>
